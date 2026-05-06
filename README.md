@@ -1,2 +1,2 @@
-# KingGoat.github.io
+kinggoat.messaging.com
 For messaging
